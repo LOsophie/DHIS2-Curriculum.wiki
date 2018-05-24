@@ -19,7 +19,7 @@ Between lessons, we may ask you to watch a video, perform an exercise, or read s
 
 For this reason, we have adopted a **streamed approach** in our training. You will split into three different groups, each composed of members who hold similar roles. We will all meet together for the first training session, and come together for a shared reflection session at the end of the training. But for much of the training, LogicalOutcomes trainers will meet with the three groups separately:
 
-   **System administrators** have a lot of learning to get through. We'll probably ask you to join us for ten 90-min sessions, so that we can help you develop the full skillset you need to run your DHIS2 instance and improve it over time.
+   ``**System administrators** have a lot of learning to get through. We'll probably ask you to join us for ten 90-min sessions, so that we can help you develop the full skillset you need to run your DHIS2 instance and improve it over time.
 
    **Data entry co-ordinators** will attend fewer sessions. We aim to teach you the operations that you need to perform in DHIS2 over the course of just two lessons, plus the introductory session and final reflection.
 
