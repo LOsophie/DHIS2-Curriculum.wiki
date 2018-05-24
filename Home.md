@@ -7,7 +7,7 @@ We are curious about _your_ learning objectives! You will have a chance to explo
 
 ###   **How the training will work**
 
-**Structure:** We have designed this training around your unique instance in DHIS2. We will meet weekly (possibly twice a week sometimes) for 90-min training sessions, spread over the course of eight weeks. During those sessions, we will introduce new tasks, show you how to work through them, ask you to try them out yourselves, and respond to all your questions. 
+**Structure:** We have designed this training around your unique instance in DHIS2. We will meet weekly (possibly twice a week sometimes) for 90-min training sessions, spread over the course of eight weeks. During those sessions, we will introduce new tasks, show you how to work through them, ask you to try them out, and respond to all your questions. 
 
 Between lessons, we may ask you to watch a video, perform an exercise, or read some text in preparation for the next training session. All instructions and learning materials are available right here, in the TNC training wiki. You can locate them in the right-hand menu.
 
