@@ -11,7 +11,7 @@ We are curious about _your_ learning objectives! You will have a chance to explo
 
 Most of our work will take place in a private DHIS2 dev-space, where you can feel free to try new things without accidentally deleting something important. Some of our work will take place in worksheets, where you will prepare data for upload to DHIS2.
 
-Between lessons, we may ask you to watch a video, perform an exercise, or read some text in preparation for the next training session. 
+**Materials:** Between lessons, we may ask you to watch a video, perform an exercise, or read some text in preparation for the next training session. 
 
 All instructions and learning materials are available right here, in the TNC training wiki. You can locate them in the right-hand menu.
 
@@ -27,11 +27,6 @@ For this reason, we have adopted a **streamed approach** in our training. You wi
 Our training will be held using Microsoft Teams' meeting function. Teams is an online communication platform. It is easy to use, and provides reliable connection for group calls. Teams is also a great space for asking questions or collaborating over exercises during the week. You will receive login information prior to the start of training.
 
 Although Teams supports video chat, we will probably keep our cameras turned off for the training sessions. This uses less bandwidth, and it allows us to share our screens as we walk you through operations in DHIS2.
-
-**Wiki and materials:**
-All your learning materials are right here in the TNC training wiki. You can navigate through them by scrolling through the menu at the right-hand side of the page. System administrators will find all of the materials useful, but data entry co-ordinators and reporting staff are expected to work through only those units that are relevant to them.
-
-**Example data:** We want you to gain experience working with "real world" data, so all the examples we use will come directly from TNC's DHIS2 instance. 
 
 ### A note about DHIS2
 DHIS2 is a powerful system for monitoring and evaluation. It has all sorts of wonderful capabilities that allow you to track the way that programs are delivered, assess program outcomes, and share findings in beautiful reports. These capabilities make DHIS2 very powerful and flexible, but they also make it complicated. As a result, DHIS2 can be intimidating to learn. 
