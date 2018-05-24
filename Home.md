@@ -1,7 +1,7 @@
 Hello TNC training team!  Welcome to your training in DHIS2, provided by LogicalOutcomes.
 
 ### Training objective
-Our objective for this training is to help you understand your DHIS2 instance, implement it, and improve or expand it over time. Participants should exit the course having developed all the skills they need to begin working with DHIS2. Going forward, we want you to feel confident building new skills independently, as you continue to work with DHIS2.
+Our objective for this training is to help you understand your DHIS2 instance, implement it, and improve or expand it over time. Participants should exit the course having developed all the skills they need to begin working with DHIS2. Going forward, we want you to feel confident building new skills independently.
 
 We are curious about _your_ learning objectives! You will have a chance to explore your goals for the course in our first session together.
 
