@@ -11,9 +11,9 @@ We are curious about _your_ learning objectives! You will have a chance to explo
 
 Most of our work will take place in a private DHIS2 dev-space, where you can feel free to try new things without accidentally deleting something important. Some of our work will take place in worksheets, where you will prepare data for upload to DHIS2.
 
-**Materials:** Between lessons, we may ask you to watch a video, perform an exercise, or read some text in preparation for the next training session. 
+Between lessons, we may ask you to watch a video, perform an exercise, or read some text in preparation for the next training session. 
 
-All instructions and learning materials are available right here, in the TNC training wiki. You can locate them in the right-hand menu.
+**Materials:** All instructions and learning materials are available right here, in the TNC training wiki. You can locate them in the right-hand menu.
 
 **A streamed approach to training:** Each member of the TNC evaluation team occupies a particular role. We want to help each of you to develop the specific skills that you need to perform your work effectively. 
 
